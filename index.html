@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio · Nicoll</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════
+       BOTÓN VOLVER AL INICIO (FIJO)
+  ══════════════════════════════ -->
+  <a href="#top" class="back-to-top" id="backToTop" aria-label="Volver al inicio">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </a>
+
+  <!-- ══════════════════════════════
+       HERO / PORTADA
+  ══════════════════════════════ -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-image-wrap rv rv-fade">
+        <div class="hero-image-frame">
+          <img src="img/recreando foto.jpeg" alt="Nicoll" class="hero-img">
+        </div>
+      </div>
+
+      <div class="hero-text rv rv-up">
+        <h1 class="hero-title">PORTFOLIO<br><span>NICOLL</span></h1>
+        <p class="hero-sub">Creandora de contenido multimedia que conecta, inspira y trasciende.</p>
+        <nav class="hero-nav">
+          <a href="#about" class="btn-neon">Sobre mí</a>
+          <a href="#proyectos" class="btn-outline">Proyectos</a>
+          <a href="#contact" class="btn-ghost">Contacto</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       ABOUT
+  ══════════════════════════════ -->
+  <section id="about" class="about">
+    <div class="about-inner">
+      <div class="section-label rv rv-up">01 — Sobre mí</div>
+
+      <div class="about-container">
+        <div class="about-image-wrap rv rv-left">
+          <img src="img/yo sonriendo.jpeg" alt="Nicoll" class="about-img">
+          <div class="about-img-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-text rv rv-right">
+          <h2 class="section-title">Quién soy</h2>
+          <p class="about-bio">Soy una creadora de contenido y diseñadora apasionada por transformar ideas en experiencias visuales que conectan con las personas. Me interesa explorar la creatividad a través de la fotografía, el diseño y la narrativa visual, creando piezas que transmitan emociones y cuenten historias auténticas. Disfruto aprender constantemente, experimentar con nuevas herramientas y desarrollar proyectos que inspiren, comuniquen y generen impacto.</p>
+          <div class="skills-block">
+            <h3 class="skills-label">Hard Skills</h3>
+            <div class="skills">
+              <span class="skill-tag">Ps</span>
+              <span class="skill-tag">Ai</span>
+              <span class="skill-tag">Pr</span>
+              <span class="skill-tag">Lr</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       CARRUSEL — Destacados
+  ══════════════════════════════ -->
+  <section class="carousel-section">
+    <div class="carousel-inner">
+      <div class="section-label rv rv-up">02 — Destacados</div>
+      <h2 class="section-title rv rv-up">Trabajos recientes</h2>
+
+      <div class="carousel-wrapper rv rv-up">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- SLIDE 0 — VIDEO (primero) -->
+          <div class="carousel-slide carousel-slide--video">
+            <video
+              src="video/comercial.mp4"
+              class="carousel-video"
+              controls
+              preload="metadata"
+              playsinline
+              aria-label="Comercial — Cosmos 00"
+            >
+              Tu navegador no admite video HTML5.
+            </video>
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Video</span>
+              <p class="carousel-cap-title">Comercial</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 1 -->
+          <div class="carousel-slide">
+            <img src="img/foto abandono grande espacio.jpeg" alt="Trabajo 1" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Fotografía</span>
+              <p class="carousel-cap-title">Abandono infantil</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 2 -->
+          <div class="carousel-slide">
+            <img src="img/mural indigena.jpg" alt="Trabajo 2" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Fotografía</span>
+              <p class="carousel-cap-title">Mural Indigena</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 3 -->
+          <div class="carousel-slide">
+            <img src="img/autorretrato.jpeg" alt="Trabajo 3" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Fotografía</span>
+              <p class="carousel-cap-title">Recreacion fotografíca</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 4 -->
+          <div class="carousel-slide">
+            <img src="img/dana mirada.jpg" alt="Trabajo 4" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Fotografía</span>
+              <p class="carousel-cap-title">Caracterización</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 5 -->
+          <div class="carousel-slide">
+            <img src="img/espacio negativo botones.jpg" alt="Trabajo 5" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Fotografía</span>
+              <p class="carousel-cap-title">Espacio negativo</p>
+            </div>
+          </div>
+
+          <!-- SLIDE 6 -->
+          <div class="carousel-slide">
+            <img src="img/mecanico.jpeg" alt="Trabajo 6" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Fotografía</span>
+              <p class="carousel-cap-title">Profesión</p>
+            </div>
+          </div>
+
+          <!-- Clones para loop infinito -->
+          <div class="carousel-slide carousel-clone carousel-slide--video">
+            <video
+              src="video/comercial.mp4"
+              class="carousel-video"
+              controls
+              preload="none"
+              playsinline
+            >
+              Tu navegador no admite video HTML5.
+            </video>
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Video</span>
+              <p class="carousel-cap-title">VIdeio publicitario</p>
+            </div>
+          </div>
+
+          <div class="carousel-slide carousel-clone">
+            <img src="img/foto abandono grande espacio.jpeg" alt="Trabajo 1" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Fotografía</span>
+              <p class="carousel-cap-title">Cosmos 01</p>
+            </div>
+          </div>
+
+          <div class="carousel-slide carousel-clone">
+            <img src="img/mural indigena.jpg" alt="Trabajo 2" loading="lazy">
+            <div class="carousel-caption">
+              <span class="carousel-cap-label">Social Media</span>
+              <p class="carousel-cap-title">Cosmos 02</p>
+            </div>
+          </div>
+
+        </div><!-- /carousel-track -->
+
+        <!-- Controles -->
+        <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Anterior">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Siguiente">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Dots -->
+        <div class="carousel-dots" id="carouselDots" aria-label="Navegación del carrusel"></div>
+
+      </div><!-- /carousel-wrapper -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       PROYECTOS
+  ══════════════════════════════ -->
+  <section id="proyectos" class="projects">
+    <div class="projects-inner">
+      <div class="section-label rv rv-up">03 — Proyectos</div>
+      <h2 class="section-title rv rv-up">Mis Proyectos</h2>
+      <p class="section-sub rv rv-up">Una selección de trabajos recientes.</p>
+
+      <div class="grid">
+        <div class="grid-item rv rv-up"
+             data-title="Proyección Sentimiento"
+             data-desc="Este proyecto se baso en la proyección de una emoción la cual es el abandono infantil, que es muy recurrente en las infancias"
+             data-category="Fotografía / Dirección de arte"
+             data-tech="Adobe Photoshop · Lightroom ">
+          <div class="grid-img-wrap">
+            <img src="img/abandono amarrando zapatos.jpeg" alt="Proyecto 1" loading="lazy">
+            <div class="grid-hover" aria-hidden="true"><span class="grid-hover-icon">+</span></div>
+          </div>
+        </div>
+
+        <div class="grid-item rv rv-up"
+             data-title="Proyección Sentimiento"
+             data-desc="Este proyecto se baso en la proyección de una emoción la cual es el abandono infantil, que es muy recurrente en las infancias"
+             data-category="Social Media / Edición"
+             data-tech="Adobe Photoshop · Lightroom ">
+          <div class="grid-img-wrap">
+            <img src="img/abandono comiendo{.jpeg" alt="Proyecto 2" loading="lazy">
+            <div class="grid-hover" aria-hidden="true"><span class="grid-hover-icon">+</span></div>
+          </div>
+        </div>
+
+        <div class="grid-item rv rv-up"
+             data-title="Caracterización"
+             data-desc="Este proyecto fue una caracterizacion en una diosa griega, enfatizandolo con los colores caracteristicos"
+             data-category="Fotografía / Concepto"
+             data-tech="Lightroom · Adobe Photoshop">
+          <div class="grid-img-wrap">
+            <img src="img/dana de lado.jpg" alt="Proyecto 3" loading="lazy">
+            <div class="grid-hover" aria-hidden="true"><span class="grid-hover-icon">+</span></div>
+          </div>
+        </div>
+
+        <div class="grid-item rv rv-up"
+             data-title="Profesión"
+             data-desc="Este ptoyecto esta centrado en dar visibilidad a las profesiones mas comunes e importantes en el dia a dia"
+             data-category="Video / Producción"
+             data-tech="Adobe Photoshop · Lightroom ">
+          <div class="grid-img-wrap">
+            <img src="img/mecanico.jpeg" alt="Proyecto 4" loading="lazy">
+            <div class="grid-hover" aria-hidden="true"><span class="grid-hover-icon">+</span></div>
+          </div>
+        </div>
+
+        <div class="grid-item rv rv-up"
+             data-title="Murales"
+             data-desc="Este proyecto estaba en busca de dar visibilidad al los murales en las calles los cuales dan visibilidad a las comunidades indigenas y afrodescendientes del pais"
+             data-category="Branding / Diseño"
+             data-tech="Adobe Photoshop · Lightroom">
+          <div class="grid-img-wrap">
+            <img src="img/mural señora.jpg" alt="Proyecto 5" loading="lazy">
+            <div class="grid-hover" aria-hidden="true"><span class="grid-hover-icon">+</span></div>
+          </div>
+        </div>
+
+        <div class="grid-item rv rv-up"
+             data-title="Recreación Fotografíca"
+             data-desc="Este ptoyecto de fotografia fue una recreacion a unas foto hechas por una fotografa estadounidense y de un fotografo colombiano"
+             data-category="UGC / Marketing"
+             data-tech="Premiere · Lightroom · Canva Pro">
+          <div class="grid-img-wrap">
+            <img src="img/recreando foto.jpeg" alt="Proyecto 6" loading="lazy">
+            <div class="grid-hover" aria-hidden="true"><span class="grid-hover-icon">+</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       MODAL
+  ══════════════════════════════ -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Detalle del proyecto">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">&#10005;</button>
+      <div class="modal-body">
+        <span class="modal-category" id="modalCategory"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-tech-wrap">
+          <span class="modal-tech-label">Tecnologías</span>
+          <p class="modal-tech" id="modalTech"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       CONTACTO
+  ══════════════════════════════ -->
+  <section id="contact" class="contact">
+    <div class="contact-inner">
+      <div class="section-label rv rv-up">04 — Contacto</div>
+      <h2 class="section-title rv rv-up">Hablemos</h2>
+      <p class="contact-sub rv rv-up">¿Tienes un proyecto en mente? Escríbeme.</p>
+
+      <div class="socials rv rv-up">
+        <a href="https://www.instagram.com/rincon_nicoll?igsh=MXhya294NXg5ZHFhNA==" class="social-link">
+          <span class="social-icon">IG</span>
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@nicollrincon758?_r=1&_t=ZS-96fowHc2NOs" class="social-link">
+          <span class="social-icon">TT</span>
+          <span>TikTok</span>
+        </a>
+      </div>
+
+      <footer class="footer rv rv-up">
+        <p>© 2026 · Nicoll</p>
+      </footer>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
